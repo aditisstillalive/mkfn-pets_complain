@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LIMIT = 140;
-const LINE = "She sniffs every stranger's baby, but I sniff ONE stranger's butt and suddenly it's time to go home.";
+const LINE = "She sniffs every baby's head at the park, but I sniff ONE stranger's butt and suddenly it's time to go home.";
 
 const text = LINE.trim();
 const length = [...text].length;
